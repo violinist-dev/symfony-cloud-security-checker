@@ -11,7 +11,7 @@ class SecurityChecker
 
     protected $processFactory;
 
-    public function checkDirectory($dir)
+    public function checkDirectory($dir) : array
     {
         // Start with putting a silence file in the home directory. This is because otherwise the command might want to
         // complain about updating the symfony command.
